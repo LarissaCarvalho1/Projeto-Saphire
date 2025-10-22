@@ -82,12 +82,12 @@ a {
 .main-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 10px 20px;
+  margin-top: 15px;
+  padding: 10px 20px; 
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 120px 34px;
-  /* background-color: red; */
 }
 
 /* Início da main */
@@ -103,6 +103,7 @@ a {
     rgba(14, 51, 61, 1) 0%,
     rgba(25, 94, 112, 1) 100%
   );
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -220,18 +221,18 @@ a {
 }
 
 /* Fim main */
-
 .main-signup {
+  max-width: 1200px;
+  margin: 0 auto;
   padding: 0px 20px;
   margin-bottom: 120px;
 }
 
 .main-signup-container {
-  max-width: 1200px;
   height: 448px;
-  margin: 0 auto;
   border-radius: 50px;
   display: grid;
+  columns: 1fr;
   justify-content: center;
   align-items: center;
   color: #ffffff;
